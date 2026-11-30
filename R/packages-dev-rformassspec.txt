@@ -7,3 +7,5 @@ MASS
 robustbase
 msentropy
 patrick
+signal
+magick

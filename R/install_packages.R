@@ -30,5 +30,7 @@ install_packages <- function(path = ".", files = dir(path, pattern = ".txt$")) {
     }
 }
 
-## RUn the installation.
+## Run the installation.
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
 install_packages()
