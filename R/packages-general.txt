@@ -19,6 +19,7 @@ ggthemes
 ggfortify
 gridExtra
 ComplexHeatmap
+DiagrammeR
 ## other
 reshape2
 rmarkdown
